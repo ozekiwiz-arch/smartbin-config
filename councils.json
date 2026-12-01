@@ -4,9 +4,9 @@
     "goldCoast": "automatic",
     "logan": "automatic",
     "moretonBay": "automatic",
-    "redland": "automatic",
-    "sunshineCoast": "automatic",
-    "toowoomba": "automatic",
+    "redland": "guided",
+    "sunshineCoast": "guided",
+    "toowoomba": "guided",
     "ipswich": "guided",
     "lockyerValley": "guided",
     "noosa": "guided"
