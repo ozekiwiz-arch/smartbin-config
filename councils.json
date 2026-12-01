@@ -1,0 +1,14 @@
+{
+  "councils": {
+    "brisbane": "automatic",
+    "goldCoast": "automatic",
+    "logan": "automatic",
+    "moretonBay": "automatic",
+    "redland": "automatic",
+    "sunshineCoast": "automatic",
+    "toowoomba": "automatic",
+    "ipswich": "guided",
+    "lockyerValley": "guided",
+    "noosa": "guided"
+  }
+}
